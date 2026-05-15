@@ -330,35 +330,35 @@ if st.button("Run Monte Carlo Simulation"):
                 mean_increment,
                 linestyle="--",
                 linewidth=2,
-                label=f"Mean = {mean_increment:.2f}%"
+                label=f"Mean = {mean_increment:.2f}"
             )
 
             ax_sd.axvline(
                 minus_1sd,
                 linestyle="--",
                 linewidth=1.5,
-                label=f"-1 SD = {minus_1sd:.2f}%"
+                label=f"-1 SD = {minus_1sd:.2f}"
             )
 
             ax_sd.axvline(
                 plus_1sd,
                 linestyle="--",
                 linewidth=1.5,
-                label=f"+1 SD = {plus_1sd:.2f}%"
+                label=f"+1 SD = {plus_1sd:.2f}"
             )
 
             ax_sd.axvline(
                 minus_2sd,
                 linestyle=":",
                 linewidth=1.5,
-                label=f"-2 SD = {minus_2sd:.2f}%"
+                label=f"-2 SD = {minus_2sd:.2f}"
             )
 
             ax_sd.axvline(
                 plus_2sd,
                 linestyle=":",
                 linewidth=1.5,
-                label=f"+2 SD = {plus_2sd:.2f}%"
+                label=f"+2 SD = {plus_2sd:.2f}"
             )
 
             ax_sd.set_title(
@@ -375,7 +375,7 @@ if st.button("Run Monte Carlo Simulation"):
 
         else:
             st.warning(
-                "The standard deviation is 0.00%, which means all historical monthly increments are identical. "
+                "The standard deviation is 0.00, which means all historical monthly increments are identical. "
                 "A distribution curve cannot be meaningfully generated."
             )
 
@@ -386,10 +386,10 @@ if st.button("Run Monte Carlo Simulation"):
 
         interpretation = f"""
         Based on the **{months_data}-month historical physical progress data**, the average monthly increment is 
-        **{mean_increment:.2f}%**, with a standard deviation of **{std_dev:.2f}%**.
+        **{mean_increment:.2f}%**, with a standard deviation of **{std_dev:.2f}**.
 
-        The **±1 standard deviation range** falls between **{minus_1sd:.2f}%** and 
-        **{plus_1sd:.2f}%**, indicating the typical variation of monthly physical progress around the average.
+        The **±1 standard deviation range** falls between **{minus_1sd:.2f}** and 
+        **{plus_1sd:.2f}**, indicating the typical variation of monthly physical progress around the average.
 
         A higher standard deviation reflects greater fluctuation in monthly progress performance, while a lower 
         standard deviation indicates more stable and consistent progress. This variability is used as an important 
@@ -402,7 +402,7 @@ if st.button("Run Monte Carlo Simulation"):
 
         st.markdown(f"""
         Based on the **24 months of historical physical progress data**, the project recorded an 
-        **average monthly increment of {average_increment:.2f}%**, with a **standard deviation of {standard_deviation:.2f}%**. 
+        **average monthly increment of {average_increment:.2f}%**, with a **standard deviation of {standard_deviation:.2f}**. 
         This indicates the average rate of progress achieved and the degree of fluctuation in monthly performance.
 
         Using **{int(iterations):,} Monte Carlo simulation iterations**, the analysis forecasts that the remaining 
